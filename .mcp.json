@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "github": {
+      "type": "url",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "note": "Enable GitHub integration for PR management"
+    }
+  },
+  "_comment": "Add MCP servers here. Examples: GitHub, Jira, Slack, Notion. See https://docs.claude.com/en/docs/claude-code/mcp"
+}
